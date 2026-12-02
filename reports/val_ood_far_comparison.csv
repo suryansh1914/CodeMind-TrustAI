@@ -1,0 +1,5 @@
+Method,AUROC,AUPR,FPR@95%TPR (%),OOD Det @ 5% ID-FPR (%)
+kNN Cosine (k=20),0.9236,0.7931,30.62,61.2
+Mahalanobis (Ledoit-Wolf),0.8827,0.5697,32.02,25.93
+Classifier Entropy (TF-IDF),0.2487,0.1489,95.54,0.13
+Energy Score (TF-IDF),0.2487,0.1489,95.54,0.13

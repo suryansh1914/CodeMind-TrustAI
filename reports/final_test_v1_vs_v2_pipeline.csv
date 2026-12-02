@@ -1,0 +1,3 @@
+Pipeline,Band (+/-),Accept (%),Review (%),Reject (%),Auto Error (%),Auto Prec,Auto Rec,Auto F1,Worst-Grp FPR (%)
+TrustAI v1.0 (TF-IDF + kNN OOD),0.1,71.88,23.54,4.58,4.81,0.6945,0.7825,0.7359,51.85
+TrustAI v2.0 (Hybrid + kNN OOD),0.1,71.14,24.28,4.58,4.69,0.7091,0.6915,0.7002,25.49

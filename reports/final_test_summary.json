@@ -1,0 +1,35 @@
+{
+  "locked_config": {
+    "ood_method": "kNN Cosine (k=20) on all-MiniLM-L6-v2",
+    "tau_ood_95pct_id_val": 0.6491332054138184,
+    "toxicity_threshold": 0.2,
+    "selected_review_band_delta": 0.1
+  },
+  "locked_temperature": 0.8453060384878185,
+  "classification_and_calibration": {
+    "ROC-AUC": 0.90291,
+    "PR-AUC": 0.61613,
+    "Brier (Orig)": 0.06895,
+    "Brier (Cal)": 0.06956,
+    "NLL (Orig)": 0.23793,
+    "NLL (Cal)": 0.23402,
+    "ECE (Orig)": 0.04577,
+    "ECE (Cal)": 0.04019,
+    "F1 @ 0.50": 0.34728,
+    "F1 @ 0.20": 0.57527,
+    "Bal Acc @ 0.20": 0.77822,
+    "Prec @ 0.20": 0.53098,
+    "Recall @ 0.20": 0.62763
+  },
+  "unified_trustai_id_test": {
+    "Band (+/-)": 0.1,
+    "Accept (%)": 71.88,
+    "Review (%)": 23.54,
+    "Reject (%)": 4.58,
+    "Auto Error (%)": 4.81,
+    "Auto Prec": 0.6945,
+    "Auto Rec": 0.7825,
+    "Auto F1": 0.7359,
+    "Worst-Grp FPR (%)": 51.85
+  }
+}

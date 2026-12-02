@@ -1,0 +1,5 @@
+Benchmark,Method,AUROC,AUPR,FPR@95%TPR (%),ID False Alarm (%),OOD Detection (%)
+Far-OOD (AG News),kNN Cosine (k=20),0.928,0.7961,28.42,4.58,59.8
+Far-OOD (AG News),Mahalanobis (Ledoit-Wolf),0.8876,0.5743,30.9,,
+Near-OOD (Yelp Reviews),kNN Cosine (k=20),0.8989,0.6091,23.42,4.58,24.07
+Near-OOD (Yelp Reviews),Mahalanobis (Ledoit-Wolf),0.8241,0.4428,40.12,,

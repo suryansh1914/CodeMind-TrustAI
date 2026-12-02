@@ -1,0 +1,3 @@
+Model,Thresh,ROC-AUC,PR-AUC,F1,Bal Acc,Worst-Grp FPR (%),Worst-Grp FNR (%),Worst-Grp Acc (%)
+v1.0 TF-IDF Baseline,0.2,0.9041,0.6248,0.5805,0.7794,42.86 (black),39.06 (christian),66.08 (white)
+v2.0 Hybrid (TF-IDF+DenseBal),0.19,0.8979,0.6132,0.5712,0.7569,28.57 (black),55.32 (muslim),71.43 (black)

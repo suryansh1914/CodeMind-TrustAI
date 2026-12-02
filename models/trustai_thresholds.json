@@ -1,0 +1,6 @@
+{
+  "ood_method": "kNN Cosine (k=20) on all-MiniLM-L6-v2",
+  "tau_ood_95pct_id_val": 0.6491332054138184,
+  "toxicity_threshold": 0.2,
+  "selected_review_band_delta": 0.1
+}

@@ -1,0 +1,4 @@
+Variant,Temperature,Brier,NLL,ECE
+Original (Uncalibrated),1.0,0.06697,0.23179,0.04775
+Temp Scaled (Full Val Fit),0.84531,0.06751,0.2272,0.03959
+"Temp Scaled (5-Fold OOF, Leak-Free)",0.84531,0.06751,0.22721,0.03972

@@ -1,0 +1,10 @@
+Group,Val Samples,OOD False-Reject Rate (%)
+male,536,1.68
+female,677,0.74
+identity_any,2050,0.68
+christian,490,0.2
+LGBTQ,148,0.0
+muslim,220,0.0
+other_religions,112,0.0
+black,178,0.0
+white,304,0.0

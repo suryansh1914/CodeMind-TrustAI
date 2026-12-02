@@ -1,0 +1,15 @@
+{
+    "project": "CodeMind-TrustAI",
+    "version": "1.0",
+    "seed": 42,
+    "framework": "PyTorch",
+    "dataset": "WILDS",
+    "initial_model": "ResNet18",
+    "research": [
+        "distribution_shift",
+        "uncertainty_estimation",
+        "calibration",
+        "ood_detection",
+        "selective_prediction"
+    ]
+}
